@@ -10,7 +10,7 @@ const Project = () => {
       project_logo: '/cosmo.png',
       project_desc: 'A social media application which connects people based on interests of one another.',
       project_version: 'v0.0.5',
-      project_link: 'https://cosmo-qpz6-4vkcd2erp-kabindrabohara1-9505s-projects.vercel.app/'
+      project_link: 'https://cosmo-qpz6.vercel.app/'
     },
     {
       id: '3',
