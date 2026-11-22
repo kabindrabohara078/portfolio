@@ -4,13 +4,33 @@ import './Pages.css'
 const Project = () => {
   const projects = [
     {
+      id: '5',
+      project_name: 'Real-Sum',
+      project_date: '29-08-2026',
+      project_logo: '/cosmo.png',
+      project_desc: 'A real world scenario oriented problem solving platform.',
+      project_version: 'v1.0.0',
+      project_link: 'https://cosmo-qpz6.vercel.app/',
+      tech_stack: [
+        { name: 'FastAPI', logo: '/skills/fastapi-svgrepo-com.svg' },
+        { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
+        { name: 'Tailwind CSS', logo: '/skills/tailwindcss-svgrepo-com.svg' }
+      ]
+    },
+    {
       id: '4',
       project_name: 'Cosmo',
       project_date: '20-06-2026',
       project_logo: '/cosmo.png',
       project_desc: 'A social media application which connects people based on interests of one another.',
       project_version: 'v0.0.5',
-      project_link: 'https://cosmo-qpz6.vercel.app/'
+      project_link: 'https://cosmo-qpz6.vercel.app/',
+      tech_stack: [
+        { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
+        { name: 'Spring Boot', logo: '/skills/spring-boot-svgrepo-com.svg' },
+        { name: 'PostgreSQL', logo: '/skills/postgresql-svgrepo-com.svg' },
+        { name: 'Redis', logo: '/skills/redis-svgrepo-com.svg' }
+      ]
     },
     {
       id: '3',
@@ -19,7 +39,14 @@ const Project = () => {
       project_logo: '/echograph.png',
       project_desc: 'An AI semantic memory system built on React, allowing cognitive contextual storage, embedding search, and API queries.',
       project_version: 'v0.0.5',
-      project_link: 'https://echograph-frontend.vercel.app/'
+      project_link: 'https://echograph-frontend.vercel.app/',
+      tech_stack: [
+        { name: 'FastAPI', logo: '/skills/fastapi-svgrepo-com.svg' },
+        { name: 'PostgreSQL', logo: '/skills/postgresql-svgrepo-com.svg' },
+        { name: 'Sentence Transformer', logo: '/skills/sentence-transformers.svg' },
+        { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
+        { name: 'Tailwind CSS', logo: '/skills/tailwindcss-svgrepo-com.svg' }
+      ]
     },
     {
       id: '2',
@@ -28,7 +55,14 @@ const Project = () => {
       project_logo: '/portfolio-logo.jpeg',
       project_desc: 'A portfolio showing skills, resume, experience and more. Built with React and love.',
       project_version: 'v1.0.0',
-      project_link: 'NA'
+      project_link: 'NA',
+      tech_stack: [
+        { name: 'HTML5', logo: '/skills/language-html5-svgrepo-com.svg' },
+        { name: 'CSS3', logo: '/skills/language-css3-svgrepo-com.svg' },
+        { name: 'JavaScript', logo: '/skills/language-javascript-svgrepo-com.svg' },
+        { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
+        { name: 'Tailwind CSS', logo: '/skills/tailwindcss-svgrepo-com.svg' }
+      ]
     },
     {
       id: '1',
@@ -37,7 +71,14 @@ const Project = () => {
       project_logo: '/just_do.png',
       project_desc: 'A clean and simple task manager. Add, complete, filter, and persist your daily todo items seamlessly.',
       project_version: 'v1.0.0',
-      project_link: 'https://just-do-jet.vercel.app/'
+      project_link: 'https://just-do-jet.vercel.app/',
+      tech_stack: [
+        { name: 'HTML5', logo: '/skills/language-html5-svgrepo-com.svg' },
+        { name: 'CSS3', logo: '/skills/language-css3-svgrepo-com.svg' },
+        { name: 'JavaScript', logo: '/skills/language-javascript-svgrepo-com.svg' },
+        { name: 'Python', logo: '/skills/language-python-svgrepo-com.svg' },
+        { name: 'FastAPI', logo: '/skills/fastapi-svgrepo-com.svg' }
+      ]
     },
     {
       id: '0',
@@ -46,7 +87,12 @@ const Project = () => {
       project_logo: '/basic-text-game-app-logo.jpeg',
       project_desc: 'My first small project. A simple text modifier tool executing string operations such as reversal, casing changes, size variations, and count analysis.',
       project_version: 'v1.0.0',
-      project_link: 'https://text-game-app.onrender.com/'
+      project_link: 'https://text-game-app.onrender.com/',
+      tech_stack: [
+        { name: 'HTML5', logo: '/skills/language-html5-svgrepo-com.svg' },
+        { name: 'CSS3', logo: '/skills/language-css3-svgrepo-com.svg' },
+        { name: 'JavaScript', logo: '/skills/language-javascript-svgrepo-com.svg' }
+      ]
     }
   ]
 
@@ -68,6 +114,7 @@ const Project = () => {
             desc={project.project_desc} 
             ver={project.project_version} 
             link={project.project_link}
+            techStack={project.tech_stack}
           />
         ))}
       </div>
