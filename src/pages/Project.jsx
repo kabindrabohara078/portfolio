@@ -7,10 +7,10 @@ const Project = () => {
       id: '5',
       project_name: 'Real-Sum',
       project_date: '29-08-2026',
-      project_logo: '/cosmo.png',
+      project_logo: '/real-sum.png',
       project_desc: 'A real world scenario oriented problem solving platform.',
       project_version: 'v1.0.0',
-      project_link: 'https://cosmo-qpz6.vercel.app/',
+      project_link: 'https://real-sum-ui.vercel.app/',
       tech_stack: [
         { name: 'FastAPI', logo: '/skills/fastapi-svgrepo-com.svg' },
         { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
@@ -19,12 +19,12 @@ const Project = () => {
     },
     {
       id: '4',
-      project_name: 'Cosmo',
+      project_name: 'Statics',
       project_date: '20-06-2026',
-      project_logo: '/cosmo.png',
+      project_logo: '/statics-logo.png',
       project_desc: 'A social media application which connects people based on interests of one another.',
       project_version: 'v0.0.5',
-      project_link: 'https://cosmo-qpz6.vercel.app/',
+      project_link: 'https://static-ui-kappa.vercel.app/',
       tech_stack: [
         { name: 'React', logo: '/skills/reactjs-svgrepo-com.svg' },
         { name: 'Spring Boot', logo: '/skills/spring-boot-svgrepo-com.svg' },
@@ -105,14 +105,14 @@ const Project = () => {
 
       <div className="projects-grid">
         {projects.map((project) => (
-          <Card 
-            key={project.id} 
-            id={project.id} 
-            name={project.project_name} 
-            date={project.project_date} 
-            logo={project.project_logo} 
-            desc={project.project_desc} 
-            ver={project.project_version} 
+          <Card
+            key={project.id}
+            id={project.id}
+            name={project.project_name}
+            date={project.project_date}
+            logo={project.project_logo}
+            desc={project.project_desc}
+            ver={project.project_version}
             link={project.project_link}
             techStack={project.tech_stack}
           />
