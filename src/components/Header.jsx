@@ -39,6 +39,11 @@ const Header = (props) => {
             </NavLink>
           </li>
           <li>
+            <NavLink to='/experience' className={({ isActive }) => isActive ? 'active' : ''}>
+              Experience
+            </NavLink>
+          </li>
+          <li>
             <NavLink to='/contacts' className={({ isActive }) => isActive ? 'active' : ''}>
               Connect
             </NavLink>

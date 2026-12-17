@@ -35,6 +35,12 @@ const Menu = (props) => {
           </li>
 
           <li>
+            <NavLink onClick={closeMenu} to='/experience'>
+              Experience
+            </NavLink>
+          </li>
+
+          <li>
             <NavLink onClick={closeMenu} to='/contacts'>
               Connect
             </NavLink>

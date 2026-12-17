@@ -534,3 +534,38 @@
     gap: 20px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   5. EXPERIENCE PAGE
+   -------------------------------------------------------------------------- */
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.experience-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.experience-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.experience-header p {
+  font-size: 18px;
+  color: #475569;
+}
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 860px;
+  width: 100%;
+  margin: 0 auto;
+}

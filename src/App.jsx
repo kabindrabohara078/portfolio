@@ -6,6 +6,7 @@ import './App.css'
 import Connect from './pages/Connect'
 import Resume from './pages/Resume'
 import Project from './pages/Project'
+import Experience from './pages/Experience'
 import About from './pages/About'
 import Menu from './components/Menu'
 
@@ -33,6 +34,7 @@ const App = () => {
             <Route path='/' element={<About/>}/>
             <Route path='/resume' element={<Resume/>}/>
             <Route path='/projects' element={<Project/>}/>
+            <Route path='/experience' element={<Experience/>}/>
             <Route path='/contacts' element={<Connect/>}/>
           </Routes>
         </div>
